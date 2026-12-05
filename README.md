@@ -11,7 +11,7 @@ for Android (Apache 2.0), which Google has archived. This is not a Google produc
 - The camera picture is read on the device only. The app has no internet permission, so nothing can be sent anywhere.
 - Test builds can be downloaded from https://facetiles.co.uk/app.html (Android, arm64).
 
-Status: a test version (0.10). It has been tuned on one tablet with one user. Expect rough edges.
+Status: a test version (0.10).
 
 ## What is different from Gameface
 
